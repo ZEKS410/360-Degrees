@@ -1,0 +1,11 @@
+{
+  "key.threesixty.menu": "Открыть меню 360 Degrees",
+  "category.threesixty": "360 Degrees",
+  "screen.threesixty.title": "360 Degrees",
+  "screen.threesixty.enabled": "Включено: %s",
+  "screen.threesixty.on": "ДА",
+  "screen.threesixty.off": "НЕТ",
+  "screen.threesixty.speed": "Скорость оборота: %s об/с",
+  "screen.threesixty.smooth": "Плавность: %s%%",
+  "screen.threesixty.done": "Готово (Esc)"
+}

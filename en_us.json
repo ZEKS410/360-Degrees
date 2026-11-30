@@ -1,0 +1,11 @@
+{
+  "key.threesixty.menu": "Open 360 Degrees menu",
+  "category.threesixty": "360 Degrees",
+  "screen.threesixty.title": "360 Degrees",
+  "screen.threesixty.enabled": "Enabled: %s",
+  "screen.threesixty.on": "ON",
+  "screen.threesixty.off": "OFF",
+  "screen.threesixty.speed": "Spin speed: %s rot/s",
+  "screen.threesixty.smooth": "Smoothness: %s%%",
+  "screen.threesixty.done": "Done (Esc)"
+}
